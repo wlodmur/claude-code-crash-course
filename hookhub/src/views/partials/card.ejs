@@ -1,0 +1,24 @@
+<%
+  const maxEvents = 3;
+  const shownEvents = hook.events.slice(0, maxEvents);
+  const hiddenEvents = hook.events.slice(maxEvents);
+%>
+<li class="card">
+  <div class="card-top">
+    <span class="category"><%= categoryLabels[hook.category] %></span>
+    <% if (hook.archived) { %><span class="archived">Archived</span><% } %>
+  </div>
+  <h2><a href="<%= hook.url %>" target="_blank" rel="noopener"><%= hook.name %><span class="visually-hidden"> (opens GitHub in a new tab)</span></a></h2>
+  <p class="owner">by <%= hook.owner %></p>
+  <p class="description"><%= hook.description %></p>
+  <ul class="event-list" aria-label="Hook events">
+    <% for (const event of shownEvents) { %><li><code><%= event %></code></li><% } %>
+    <% if (hiddenEvents.length) { %><li class="more">+<%= hiddenEvents.length %> more</li><% } %>
+  </ul>
+  <% if (hook.stars !== null) { %>
+  <p class="stats">
+    <span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="m8 1.3 2 4.2 4.6.6-3.4 3.2.9 4.6L8 11.6l-4.1 2.3.9-4.6L1.4 6.1 6 5.5z"/></svg> <%= compactNumber(hook.stars) %><span class="visually-hidden"> stars</span></span>
+    <% if (hook.pushedAt) { %><span>Updated <time datetime="<%= hook.pushedAt %>"><%= formatDate(hook.pushedAt) %></time></span><% } %>
+  </p>
+  <% } %>
+</li>

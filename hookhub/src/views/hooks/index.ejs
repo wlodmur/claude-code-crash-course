@@ -1,0 +1,12 @@
+<%- include('../partials/header') %>
+<section class="intro">
+  <h1>Find a hook for your Claude Code workflow</h1>
+  <p><%= total %> hand-picked hooks from GitHub that guard, notify, log and automate.</p>
+</section>
+<%- include('../partials/filters') %>
+<div class="results-bar">
+  <p role="status" data-count><% if (isFiltered) { %><%= hooks.length %> of <%= total %> hooks<% } else { %><%= total %> hooks<% } %></p>
+  <a href="/" data-clear<% if (!isFiltered) { %> hidden<% } %>>Clear filters</a>
+</div>
+<%- include('../partials/results') %>
+<%- include('../partials/footer') %>

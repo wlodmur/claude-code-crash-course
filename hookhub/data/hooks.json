@@ -1,0 +1,210 @@
+[
+  {
+    "repo": "disler/claude-code-hooks-mastery",
+    "name": "Claude Code Hooks Mastery",
+    "description": "Worked examples covering most hook events, with subagent and agent orchestration patterns to learn from.",
+    "category": "learning",
+    "events": ["SessionStart", "Setup", "SessionEnd", "UserPromptSubmit", "PreToolUse", "PostToolUse", "PostToolUseFailure", "PermissionRequest", "Stop", "Notification", "SubagentStart", "SubagentStop", "PreCompact"],
+    "tags": ["python", "examples", "subagents"]
+  },
+  {
+    "repo": "disler/claude-code-hooks-multi-agent-observability",
+    "name": "Multi-Agent Observability",
+    "description": "Streams hook events from several Claude Code agents to a live dashboard, with session tracking.",
+    "category": "observability",
+    "events": ["SessionStart", "SessionEnd", "UserPromptSubmit", "PreToolUse", "PostToolUse", "PostToolUseFailure", "PermissionRequest", "Stop", "Notification", "SubagentStart", "SubagentStop", "PreCompact"],
+    "tags": ["dashboard", "monitoring", "multi-agent"]
+  },
+  {
+    "repo": "parcadei/Continuous-Claude-v3",
+    "name": "Continuous Claude",
+    "description": "Carries context across sessions with ledgers and handoffs, and coordinates specialised agents.",
+    "category": "context",
+    "events": ["SessionStart", "SessionEnd", "UserPromptSubmit", "PreToolUse", "PostToolUse", "Stop", "PreCompact"],
+    "tags": ["memory", "handoff", "agents"]
+  },
+  {
+    "repo": "karanb192/claude-code-hooks",
+    "name": "Claude Code Hooks by karanb192",
+    "description": "A 22-plugin marketplace of guardrails: block dangerous commands, protect secrets and tests, log sessions.",
+    "category": "safety",
+    "events": ["SessionStart", "SessionEnd", "UserPromptSubmit", "PreToolUse", "PostToolUse", "PostToolUseFailure", "Stop", "Notification", "SubagentStop", "InstructionsLoaded", "PreCompact", "ConfigChange"],
+    "tags": ["plugins", "secrets", "git", "formatting"]
+  },
+  {
+    "repo": "shanraisshan/claude-code-hooks",
+    "name": "Voice Hooks",
+    "description": "Plays a sound for session starts, tool use, responses and nearly every other hook event.",
+    "category": "notifications",
+    "events": ["SessionStart", "Setup", "SessionEnd", "UserPromptSubmit", "UserPromptExpansion", "PreToolUse", "PostToolUse", "PostToolUseFailure", "PostToolBatch", "PermissionRequest", "PermissionDenied", "Stop", "StopFailure", "Notification", "MessageDisplay", "SubagentStart", "SubagentStop", "TeammateIdle", "TaskCreated", "TaskCompleted", "InstructionsLoaded", "PreCompact", "PostCompact", "ConfigChange", "CwdChanged", "FileChanged", "WorktreeCreate", "WorktreeRemove", "Elicitation", "ElicitationResult"],
+    "tags": ["sound", "voice", "audio"]
+  },
+  {
+    "repo": "W17ant/Claude-Office",
+    "name": "Claude Office",
+    "description": "A pixel art office where your agents sit at desks, take breaks and chat as they work in real time.",
+    "category": "observability",
+    "events": ["SessionStart", "SessionEnd", "UserPromptSubmit", "PreToolUse", "PostToolUse", "PostToolUseFailure", "PostToolBatch", "PermissionRequest", "PermissionDenied", "Stop", "StopFailure", "Notification", "SubagentStart", "SubagentStop", "TeammateIdle", "TaskCreated", "TaskCompleted", "PreCompact", "PostCompact", "PostModelSwitch", "CwdChanged", "Elicitation", "ElicitationResult"],
+    "tags": ["visualization", "pixel-art", "fun"]
+  },
+  {
+    "repo": "Heyosseus/sloppy",
+    "name": "Sloppy",
+    "description": "Checks PHP after every edit for god methods, swallowed exceptions and N+1 queries, then asks Claude to fix them.",
+    "category": "quality",
+    "events": ["PostToolUse", "Stop"],
+    "tags": ["php", "laravel", "static-analysis"]
+  },
+  {
+    "repo": "BotchetDig/workout-gate",
+    "name": "Workout Gate",
+    "description": "Blocks your prompt until you do push-ups or squats, counted live through your webcam.",
+    "category": "workflow",
+    "events": ["SessionStart", "UserPromptSubmit"],
+    "tags": ["fitness", "webcam", "fun"]
+  },
+  {
+    "repo": "GowayLee/cchooks",
+    "name": "cchooks",
+    "description": "A lightweight Python SDK that handles JSON parsing, validation and output for nine hook events.",
+    "category": "sdk",
+    "events": ["SessionStart", "SessionEnd", "UserPromptSubmit", "PreToolUse", "PostToolUse", "Stop", "Notification", "SubagentStop", "PreCompact"],
+    "tags": ["python", "sdk"]
+  },
+  {
+    "repo": "tzachbon/claude-model-router-hook",
+    "name": "Claude Model Router",
+    "description": "Classifies each prompt by task and effort, then recommends a matching model. Automatic switching is opt-in.",
+    "category": "workflow",
+    "events": ["SessionStart", "UserPromptSubmit", "PreToolUse", "PostToolUse"],
+    "tags": ["models", "cost", "routing"]
+  },
+  {
+    "repo": "trentmcnitt/cc-notifier",
+    "name": "cc-notifier",
+    "description": "macOS notifications that return you to the exact window you left, with optional push to your phone.",
+    "category": "notifications",
+    "events": ["SessionStart", "SessionEnd", "Stop", "Notification"],
+    "tags": ["macos", "push", "hammerspoon"]
+  },
+  {
+    "repo": "pascalporedda/awesome-claude-code",
+    "name": "Sound Notifications",
+    "description": "Cross-platform audio alerts for when Claude needs attention or finishes, plus JSON event logs.",
+    "category": "notifications",
+    "events": ["PreToolUse", "PostToolUse", "Stop", "Notification", "SubagentStop"],
+    "tags": ["sound", "audio", "logging"]
+  },
+  {
+    "repo": "DataFog/datafog-python",
+    "name": "DataFog",
+    "description": "Detects personal data offline and gates tool calls before it leaves your machine.",
+    "category": "safety",
+    "events": ["UserPromptSubmit", "PreToolUse", "PostToolUse"],
+    "tags": ["pii", "privacy", "python"]
+  },
+  {
+    "repo": "webdevtodayjason/claude-hooks",
+    "name": "Claude Hooks Manager",
+    "description": "A command-line tool for managing Claude Code hooks, with a bundled set to start from.",
+    "category": "sdk",
+    "events": ["PreToolUse", "PostToolUse", "Stop", "PreCompact"],
+    "tags": ["cli", "manager"]
+  },
+  {
+    "repo": "beyondcode/claude-hooks-sdk",
+    "name": "Claude Hooks SDK for PHP",
+    "description": "A Laravel-inspired PHP SDK for building hook responses with a fluent, chainable API.",
+    "category": "sdk",
+    "events": ["PreToolUse", "PostToolUse", "Stop", "Notification", "SubagentStop"],
+    "tags": ["php", "laravel", "sdk"]
+  },
+  {
+    "repo": "Dicklesworthstone/post_compact_reminder",
+    "name": "Post-Compact Reminder",
+    "description": "Detects context compaction and reminds Claude to read AGENTS.md again before it continues.",
+    "category": "context",
+    "events": ["SessionStart"],
+    "tags": ["compaction", "agents-md", "bash"]
+  },
+  {
+    "repo": "diana-random1st/secguard",
+    "name": "secguard",
+    "description": "Catches leaked credentials and blocks destructive shell commands using patterns, rules and a classifier.",
+    "category": "safety",
+    "events": ["UserPromptSubmit", "PreToolUse"],
+    "tags": ["secrets", "security", "rust"]
+  },
+  {
+    "repo": "htjun/claude-code-hooks-scv-sounds",
+    "name": "SCV Sounds",
+    "description": "StarCraft SCV voice lines when you start a session, send a prompt or finish a turn.",
+    "category": "notifications",
+    "events": ["SessionStart", "UserPromptSubmit", "Stop"],
+    "tags": ["sound", "starcraft", "fun"]
+  },
+  {
+    "repo": "gabriel-dehan/claude_hooks",
+    "name": "claude_hooks for Ruby",
+    "description": "A Ruby DSL for writing and configuring hooks, with a class for almost every event.",
+    "category": "sdk",
+    "events": ["SessionStart", "Setup", "SessionEnd", "UserPromptSubmit", "UserPromptExpansion", "PreToolUse", "PostToolUse", "PostToolUseFailure", "PostToolBatch", "PermissionRequest", "PermissionDenied", "Stop", "StopFailure", "Notification", "MessageDisplay", "SubagentStart", "SubagentStop", "TeammateIdle", "TaskCreated", "TaskCompleted", "InstructionsLoaded", "PreCompact", "PostCompact", "PreModelSwitch", "PostModelSwitch", "ConfigChange", "CwdChanged", "DirectoryAdded", "FileChanged", "WorktreeCreate", "WorktreeRemove", "Elicitation", "ElicitationResult"],
+    "tags": ["ruby", "dsl", "sdk"]
+  },
+  {
+    "repo": "rar-file/claude-rpc",
+    "name": "claude-rpc",
+    "description": "Shows your live model, project and token totals on your Discord profile.",
+    "category": "observability",
+    "events": ["SessionStart", "SessionEnd", "UserPromptSubmit", "PreToolUse", "PostToolUse", "Stop", "Notification", "SubagentStop", "PreCompact"],
+    "tags": ["discord", "presence", "node"]
+  },
+  {
+    "repo": "sushichan044/cc-hooks-ts",
+    "name": "cc-hooks-ts",
+    "description": "Define hooks in TypeScript with full type safety for inputs and outputs.",
+    "category": "sdk",
+    "events": ["SessionStart", "Setup", "SessionEnd", "UserPromptSubmit", "UserPromptExpansion", "PreSkillShellCommand", "PreToolUse", "PostToolUse", "PostToolUseFailure", "PostToolBatch", "PermissionRequest", "PermissionDenied", "Stop", "StopFailure", "Interrupt", "Notification", "MessageDisplay", "SubagentStart", "SubagentStop", "TeammateIdle", "TaskCreated", "TaskCompleted", "InstructionsLoaded", "PreCompact", "PostCompact", "PreModelSwitch", "PostModelSwitch", "ConfigChange", "CwdChanged", "DirectoryAdded", "FileChanged", "WorktreeCreate", "WorktreeRemove", "Elicitation", "ElicitationResult"],
+    "tags": ["typescript", "sdk", "types"]
+  },
+  {
+    "repo": "ithiria894/awesome-claude-code-hooks",
+    "name": "Awesome Claude Code Hooks",
+    "description": "A curated list of hooks for security, observability, code quality, notifications, git and more.",
+    "category": "learning",
+    "events": ["UserPromptSubmit", "PreToolUse", "PostToolUse", "Stop", "Notification", "InstructionsLoaded", "PostCompact", "ConfigChange", "WorktreeCreate", "WorktreeRemove"],
+    "tags": ["awesome-list", "collection"]
+  },
+  {
+    "repo": "backthread/add-reasoning-to-prs",
+    "name": "Add Reasoning to PRs",
+    "description": "Writes the decisions, trade-offs and assumptions behind a change into the pull request description.",
+    "category": "workflow",
+    "events": ["PreToolUse"],
+    "tags": ["git", "pull-requests", "documentation"]
+  },
+  {
+    "repo": "coo-quack/sensitive-canary",
+    "name": "Sensitive Canary",
+    "description": "Blocks secrets and personal data in prompts, file reads and commands before they reach the API.",
+    "category": "safety",
+    "events": ["UserPromptSubmit", "PreToolUse"],
+    "tags": ["secrets", "pii", "privacy"]
+  },
+  {
+    "repo": "tillmeier/claude-code-guardrails",
+    "name": "Claude Code Guardrails",
+    "description": "Blocks bulk git adds, unsafe SQL and process kills, and saves work state around compaction.",
+    "category": "safety",
+    "events": ["SessionStart", "PreToolUse", "PostToolUse", "PreCompact"],
+    "tags": ["git", "sql", "guardrails"]
+  },
+  {
+    "repo": "Pinperepette/grounded",
+    "name": "grounded",
+    "description": "Makes Claude read before it edits, breaks loops and checks that the identifiers it cites exist.",
+    "category": "quality",
+    "events": ["UserPromptSubmit", "PreToolUse", "PostToolUse", "Stop"],
+    "tags": ["hallucinations", "guardrails"]
+  }
+]

@@ -1,0 +1,43 @@
+<form class="filters" action="/" method="get" role="search" aria-label="Hooks" autocomplete="off" data-filters>
+  <div class="field field-search">
+    <label for="q">Search</label>
+    <input id="q" name="q" type="search" maxlength="100" value="<%= filters.q %>" placeholder="Try “secrets” or “python”">
+  </div>
+  <div class="field">
+    <label for="category">Category</label>
+    <select id="category" name="category">
+      <option value="">All categories</option>
+      <% for (const { key, label } of categories) { %>
+      <option value="<%= key %>"<% if (key === filters.category) { %> selected<% } %>><%= label %></option>
+      <% } %>
+    </select>
+  </div>
+  <div class="field">
+    <span class="field-label" id="events-label">Hook events</span>
+    <details class="events" data-events>
+      <summary aria-labelledby="events-label events-value"><span id="events-value" data-events-value><%= filters.events.length ? `${filters.events.length} selected` : 'Any event' %></span></summary>
+      <div class="events-panel">
+        <p class="events-hint">Shows hooks that use any of the events you tick.</p>
+        <div class="events-groups">
+          <% for (const group of eventGroups) { %>
+          <fieldset>
+            <legend><%= group.label %></legend>
+            <% for (const event of group.events) { %>
+            <label class="check"><input type="checkbox" name="event" value="<%= event %>"<% if (filters.events.includes(event)) { %> checked<% } %>><code><%= event %></code></label>
+            <% } %>
+          </fieldset>
+          <% } %>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="field">
+    <label for="sort">Sort by</label>
+    <select id="sort" name="sort">
+      <% for (const { key, label } of sorts) { %>
+      <option value="<%= key %>"<% if (key === filters.sort) { %> selected<% } %>><%= label %></option>
+      <% } %>
+    </select>
+  </div>
+  <button class="button button-primary filters-apply" type="submit">Apply</button>
+</form>

@@ -1,0 +1,18 @@
+<div id="results" data-results>
+  <% if (hooks.length) { %>
+  <ul class="grid">
+    <% for (const hook of hooks) { %><%- include('card', { hook }) %><% } %>
+  </ul>
+  <% } else if (total === 0) { %>
+  <div class="empty">
+    <h2>No hooks loaded yet</h2>
+    <p>Run <code>npm run db:seed</code> to fill the directory.</p>
+  </div>
+  <% } else { %>
+  <div class="empty">
+    <h2>No hooks match</h2>
+    <p>Try fewer words or a different filter.</p>
+    <a class="button" href="/">Clear filters</a>
+  </div>
+  <% } %>
+</div>
